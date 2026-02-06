@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📝 My To Do List</h2>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Enter your task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="app.js"></script>
+<!-- Firebase CDN -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<script>
+  // Firebase configuration
+  var firebaseConfig = {
+    apiKey: "AIzaSyBMHNMBZu35vpL-CY5y_oDK9i1icQIVI",
+    authDomain: "to-do-app-aef3e.firebaseapp.com",
+    projectId: "to-do-app-aef3e",
+    storageBucket: "to-do-app-aef3e.appspot.com",
+    messagingSenderId: "517555830039",
+    appId: "1:517555830039:web:3306a50fbf9c567a00cb52",
+    measurementId: "G-177TGKF9B0"
+  };
+
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+</script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
